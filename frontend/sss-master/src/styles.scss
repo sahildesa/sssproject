@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+@import "~@angular/material/prebuilt-themes/indigo-pink.css";
+
+
+* {
+  box-sizing: border-box !important;
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+html, body {
+  height: 100%;
+  //width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 17px;
+}
+
+.fs-14{
+  font-size: 14px !important;
+}
+
+.bg-img {
+    position: relative;
+    border-bottom: none;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+.rounded10 {
+    border-radius: 10px;
+}
+
+.bg-white {
+    --bs-bg-opacity: 1;
+    background-color: rgba(var(--bs-white-rgb), var(--bs-bg-opacity)) !important;
+}
+
+/* Global custom scrollbar styles */
+* {
+    scrollbar-width: thin; /* For Firefox */
+    scrollbar-color: #888 #f1f1f1; /* For Firefox */
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px; 
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+  
+  ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline {
+    border: 2px solid rgba(0, 162, 255, 0.9) !important;
+    box-shadow: 0px 0px 12px 3px rgba(0, 162, 255, 0.7) !important;
+  }
+  
+  .mat-focused .mdc-notched-outline {
+    border-width: 2px !important;
+    box-shadow: 0px 0px 12px 3px rgba(0, 162, 255, 0.7) !important;
+    transition: box-shadow 0.3s ease-in-out, border-color 0.3s ease-in-out;
+  }
+  .mat-focused .mdc-notched-outline__notch {
+    left: 0px !important;
+    width: 80px ;
+  }
+  .mat-mdc-floating-label {
+    background-color: white !important;
+    // padding-left: 40px!important;
+    // padding: 0 4px;
+    // height: 30px;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+
+
+/* CSS For TABLES*/
+td,
+th {
+  font-size: var(--font-size-11) !important;
+  font-family: var(--global-font-family) !important;
+  ;
+}
+
+td,
+th {
+  white-space: normal;
+  word-wrap: break-word;
+  max-width: inherit;
+}
+
+.mat-mdc-header-cell {
+  // padding: 15px !important;
+  padding: 0px !important;
+}
+
+.mat-mdc-cell {
+  padding: 3px 2px 0px 0px !important;
+  border-bottom-width: 1px !important;
+  height: 20px !important;
+  vertical-align: middle !important;
+}
+
+.mdc-data-table__header-row {
+  height: 40px !important;
+  vertical-align: middle !important;
+}
+
+.mat-sort-header-content {
+  font-size: var(--font-size-14) !important;
+  font-weight: var(--fw-600) !important;
+}
+
+.mdc-data-table__row {
+  height: 45px !important;
+}
+
+/* End of CSS For TABLES*/
+
+/* Paginator */
+.mat-mdc-paginator-page-size-select {
+  width: 70px !important;
+}
+
+.mat-mdc-paginator-page-size-label {
+  font-size: var(--font-size-12) !important;
+}
+
+/* End of CSS Paginator */
+
+/* Table Styling Colors */
+table td i {
+  padding-right: 6px;
+}
+
+
+.green {
+  color: green;
+}
+
+.red {
+  color: red;
+}
+.yellow {
+  color: yellow;
+}
+.blue {
+  color: blue;
+}
+
+.action {
+  color: var(--action-color);
+}
+
+.tb-disable {
+  color: var(--table-icon-disable-color) !important;
+
+}
+
+app-coinzee,app-aboutus{
+  overflow-x: hidden;
+}
+app-coinzee{
+  height: fit-content;
+}
+
+app-support{
+  height:75vh;
+}
+
+/* Mat Form Field CSS */
+:host ::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+  background-color: var(--white-color) !important;
+}
+
+:host ::ng-deep .mat-mdc-text-field-wrapper .mat-mdc-form-field-flex .mat-mdc-floating-label {
+  top: 18px !important;
+}
+
+:host ::ng-deep .mat-mdc-text-field-wrapper.mdc-text-field--outlined .mat-mdc-form-field-infix {
+  padding-top: var(--font-size-13) !important;
+}
+
+.mat-mdc-option {
+  font-size: var(--mdc-typography-body1-font-size, var(--font-size-12)) !important;
+}
+/* Ensures no overlap and proper spacing */
+.transition-height {
+  transition: max-height 0.3s ease;
+  overflow: hidden;
+}
+
+@media (max-width: 578px) {
+  .navbar-collapse.show {
+    max-height: 500px; /* adjust as needed */
+    // margin-bottom: 10px;
+  }
+
+  .navbar-collapse {
+    max-height: 0;
+  }
+  app-support{
+    height: 100%;
+
+  }
+
+}
+
+
+.mat-mdc-option {
+  min-height: 28px !important;
+}
+
+/* End Of Mat Form Field CSS */
+
+/* Table Height - Scroll */
+.th-s {
+  height: auto !important;
+  max-height: 650px !important;
+  overflow: auto !important;
+}
+
+.mdc-data-table__cell,
+.table_info .table th {
+  font-size: var(--font-size-13) !important
+}
+
+.mat-mdc-table .mat-mdc-row:hover,
+.mat-mdc-table .mat-mdc-footer-row:hover {
+  background-color: rgb(248, 248, 248) !important;
+}
+
+.table-hover>tbody>tr:hover {
+  --bs-table-accent-bg: rgb(245 246 246) !important;
+}
+
+/* Row Background highlight CSS */
+.highlight {
+  background-color: rgb(248 248 248) !important
+}
+
+.table-hover>tbody>tr:hover {
+  --bs-table-accent-bg: rgb(245 246 246) !important;
+}
+
+table-data{ background:#fff; border:1px solid #c2c7cf; border-radius:10px;}
+.table-data thead{border-bottom:1px solid #d8dbde;}
+
+.table-data tr th{font-size:10px; color:#4d5869; text-align:center; padding:20px; border-bottom:none;}
+.table-data tr td{ color:#67707f; font-size:10px; padding:10px;text-align:center; vertical-align:middle;} 
+.table-data .table tr:last-child td{ border:none;}
+
+.dash_table{ 
+  /* border-color:#c2c7cf; */
+  /* border-color: #dee8eb; */
+  border-color: #e8e8e8;
+}
+.table_info .table{ border-color:#d8dbde; color:#67707f;}
+.dash_table .table > :not(caption) > * > *{ text-align:initial; white-space:pre-line;}
+// .table_info .table > :not(:last-child) > :last-child > *{ font-size:10px; border-color:#d8dbde; color:#4d5869;}
+
+.get_start {
+  padding: 2px 10px;
+  border: 1px solid #e8eff9;
+  border-radius: 10px;
+  margin: 5px 0px;
+  background: white;
+}
+
+
+/* Modal BS5*/
+.modal-backdrop {
+  position: relative !important;
+}
